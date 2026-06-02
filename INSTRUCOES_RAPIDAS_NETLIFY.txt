@@ -1,0 +1,30 @@
+INSTRUÇÕES RÁPIDAS — PROXY OFICIAL NETLIFY
+
+LOGIN ADM:
+Email: Agolanofla@gmail.com
+Senha: William2009@
+
+PAINEL:
+Depois de publicar, abre:
+https://teu-site.netlify.app/#admin
+
+COMO PUBLICAR CORRETAMENTE:
+1. Sobe a pasta proxy-oficial-netlify para um repositório GitHub.
+2. No Netlify, escolhe Add new site > Import an existing project.
+3. Seleciona o repositório.
+4. Build command: npm run build
+5. Publish directory: public
+6. Functions directory: netlify/functions
+7. Publica.
+
+NÃO RECOMENDADO:
+- Não uses só arrastar e soltar no Netlify Drop, porque o painel precisa de Functions e Netlify Blobs.
+
+VÍDEOS:
+- Para vídeos grandes, coloca o vídeo no YouTube, Cloudflare R2, Backblaze, AWS S3, Cloudinary etc.
+- Depois cola o link no produto no campo “Vídeo do produto URL”.
+- O Netlify não é feito para armazenar vídeos de 50GB dentro do próprio site.
+
+ATUALIZAÇÃO:
+- Existe botão “Atualizar produtos da loja”.
+- A loja também atualiza sozinha a cada 15 segundos.

@@ -1,0 +1,16 @@
+{
+  "name": "proxy-oficial-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Loja Proxy Oficial pronta para Netlify com painel ADM e Netlify Blobs.",
+  "scripts": {
+    "build": "echo 'Build estático concluído'",
+    "start": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.1"
+  }
+}
